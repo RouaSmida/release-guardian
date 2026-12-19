@@ -1,4 +1,4 @@
-fastapi==0.163.0
-uvicorn==0.54.0
-prometheus-client==0.26.0
-redis==8.1.0
+fastapi==0.168.1
+uvicorn==0.58.0
+prometheus-client==0.27.0
+redis==8.2.1
